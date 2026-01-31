@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(g++:*)",
+      "Bash(wsl sudo apt:*)",
+      "Bash(wsl bash -c \"cd ''/mnt/d/Dev/Game Dev/Ray/startup'' && chmod +x *.sh\")"
+    ]
+  }
+}

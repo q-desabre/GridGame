@@ -1,0 +1,155 @@
+Core Pitch (1 paragraph)
+
+An asynchronous PvP auto-battler where players build a small grid-based base by buying and placing units from a shop. Each round, your build automatically fights another player’s saved build from the same progression tier. Strategy comes from economy management, unit placement, synergies, and merging units to evolve them.
+
+Core Gameplay Loop
+
+Round starts
+
+Shop phase
+
+Spend gold to:
+
+Buy units
+
+Reroll shop
+
+Buy XP to level up
+
+Units have rarity tiers with level-based drop rates (TFT-style)
+
+Build phase
+
+Place units on a small grid (ex: 2×2 → 3×3 as you level)
+
+3 identical units merge into a stronger version
+
+Battle phase (automatic)
+
+Your grid fights a saved build from another player on the same round/day
+
+Rewards
+
+Gain gold / XP based on outcome
+
+Next round
+
+Grid / Board
+
+Small fixed grid:
+
+Early: 2×2
+
+Mid: 3×2
+
+Late: 3×3
+
+Limited space = meaningful placement decisions
+
+Position matters (frontline, backline, protection, targeting)
+
+Units / Items (same system)
+
+Each unit placed on the grid has:
+
+Effect type:
+
+Damage
+
+Heal
+
+Shield / protect
+
+Buff allies
+
+Debuff enemies
+
+Rarity:
+
+Common → Legendary
+
+Level:
+
+Level 1 → 2 → 3 (via merging)
+
+Merging rule:
+
+3 identical units → upgraded unit
+
+Upgraded unit = stronger stats + enhanced effect
+
+Economy System
+
+Gold:
+
+Buy units
+
+Reroll shop
+
+Buy XP
+
+XP / Level:
+
+Increases:
+
+Grid size
+
+Rarity drop rates
+
+Rarity probabilities scale with player level (like TFT)
+
+Asynchronous PvP (Important Part)
+
+No live matchmaking
+
+Each round:
+
+Player’s current build is saved
+
+Match against:
+
+Another player on the same round/day
+
+Similar progression level
+
+Battle is simulated locally or server-side
+
+Results affect progression but not opponent’s run
+
+This avoids:
+
+Netcode complexity
+
+Real-time cheating issues
+
+Long queue times
+
+Why This Works
+
+Small scope (tiny grid, auto-battle)
+
+High replayability
+
+Easy to expand:
+
+New units
+
+New effects
+
+New synergies
+
+Perfect fit for solo dev + raylib
+
+One-Sentence Steam Description
+
+A strategic asynchronous PvP auto-battler where you build a compact grid-based base, merge units, manage your economy, and fight other players’ creations round after round.
+
+If you want next:
+
+I can name the systems (Shop, Board, Unit, Run, Snapshot)
+
+Help you cut scope for v1 (what to remove)
+
+Or map this directly to C++ structs / files for raylib
+
+This is a very ship-able idea 👌
